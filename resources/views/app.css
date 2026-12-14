@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+.main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 900px;
+    color: #ca2323;
+    background-color: #af2b2b;
+}
+
+.test {
+    font-size: 24px;
+    font-weight: bold;
+    color: #681414;
+}
