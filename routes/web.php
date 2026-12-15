@@ -10,3 +10,6 @@ Route::get('/', function () {
 
 Route::get('/home', [RecordController::class,'index']);
 
+Route::get('/list',function(){
+    return view('list');
+});
