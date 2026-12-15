@@ -6,7 +6,8 @@
     <title>Document</title>
   </head>
   <body>
-    <form action="">
+    <form action="{{ route('listitem') }}" method = "post">
+        @csrf
         <div>
             <input type="text" name="title" placeholder="Enter Title">
         </div>
