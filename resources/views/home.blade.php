@@ -4,7 +4,7 @@
     <h1 class="test">Record Store</h1>
     <ul>
         @foreach ($records as $record)
-            <li>{{ $record->artist }} - {{ $record->title }} ({{ $record->condition }}) - £{{ $record->price }}</li>
+            <p>{{ $record->artist }} - {{ $record->title }} ({{ $record->condition }}) - £{{ $record->price }} </p>
         @endforeach
 </div>
 </html>
@@ -13,7 +13,7 @@
     .main {
         text-align: center;
         margin-top: 50px;
-        color: #000000;
+        color: #b8b8b8;
     }
     .test {
         font-size: 36px;
@@ -23,7 +23,7 @@
 
 
 body{
-  background-color: #303030;
+  background-color: #222222;
 }
 
 </style>
