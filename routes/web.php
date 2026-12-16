@@ -16,4 +16,4 @@ Route::get('/list',function(){
     return view('list');
 });
 
-Route::post('/list',[ListController::class, 'listitem'])->name('listitem');
+Route::post('/list',[RecordController::class, 'listitem'])->name('listitem');

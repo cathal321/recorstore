@@ -4,8 +4,7 @@
     <h1 class="test">Record Store</h1>
     <ul>
         @foreach ($records as $record)
-            <p>{{ $record->artist }} -
-                 {{ $record->title }} ({{ $record->condition }}) - £{{ $record->price }} </p>
+            <p>{{ $record->artist }} - {{ $record->title }} ({{ $record->condition }}) - £{{ $record->price }} </p>
         @endforeach
 </div>
 </html>

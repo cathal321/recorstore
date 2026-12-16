@@ -27,3 +27,22 @@
     </form>
   </body>
 </html>
+
+<style>
+    .main {
+        text-align: center;
+        margin-top: 50px;
+        color: #b8b8b8;
+    }
+    .test {
+        font-size: 36px;
+        font-weight: bold;
+        color: #ffffff;
+    }
+
+
+body{
+  background-color: #222222;
+}
+
+</style>
