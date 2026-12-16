@@ -18,7 +18,7 @@
             <input type="text" name="condition" placeholder="Enter Condition">
         </div>
          <div>
-            <input type="number" name="price" placeholder="Enter Price">
+            <input type="decimal" name="price" placeholder="Enter Price">
         </div>
           <div>
             <input type="submit" name="submit" value="List Item">
