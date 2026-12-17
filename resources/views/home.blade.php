@@ -7,9 +7,17 @@
             <p>{{ $record->artist }} - {{ $record->title }} ({{ $record->condition }}) - £{{ $record->price }} </p>
         @endforeach
 </div>
+
+<div class="list">
+    <button>List an Item</button>
+</div>
 </html>
 
 <style>
+
+    .list{
+        text-align: center;
+    }
     .main {
         text-align: center;
         margin-top: 50px;
