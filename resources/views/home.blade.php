@@ -9,7 +9,7 @@
 </div>
 
 <div class="list">
-    <button>List an Item</button>
+    <button onclick="myFunction()">List an Item</button>
 </div>
 </html>
 
